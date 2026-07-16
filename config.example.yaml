@@ -1,0 +1,3 @@
+home:
+  address: "123 Example St, Your City, ST 00000"
+radii_miles: [0.5, 1.0, 1.5]

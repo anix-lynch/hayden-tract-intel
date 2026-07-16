@@ -1,0 +1,25 @@
+[project]
+name = "hayden-tract-intel"
+version = "0.1.0"
+description = "Career intelligence CRM/ETL: every employer within walking/biking distance of Hayden Tract, Culver City"
+requires-python = ">=3.12"
+dependencies = [
+    "typer>=0.15",
+    "rich>=13.9",
+    "pydantic>=2.9",
+    "requests>=2.32",
+    "pandas>=2.2",
+    "folium>=0.18",
+    "beautifulsoup4>=4.12",
+    "tenacity>=9.0",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+hayden = "hayden_tract.cli:app"
+
+[tool.uv]
+package = true
+
+[tool.setuptools.packages.find]
+include = ["hayden_tract*"]

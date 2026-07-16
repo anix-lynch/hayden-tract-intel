@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+logs/*.log
+.python-version
+*.egg-info/
+examples/demo_logs/
+
+# Real home address + generated deliverables that reference it — never commit.
+# See README "Privacy" section. Ship config.example.yaml instead of config.yaml.
+config.yaml
+output/

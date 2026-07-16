@@ -1,0 +1,8 @@
+# Public portfolio demo config — anchored on a real public neighborhood
+# (Hayden Tract, the Culver City tech corridor), never a private address.
+# Output goes to examples/demo_output/ and IS committed to the public repo.
+home:
+  address: "Hayden Tract, Culver City, CA"
+radii_miles: [0.5, 1.0, 1.5]
+output_dir: "examples/demo_output"
+log_dir: "examples/demo_logs"
